@@ -1,49 +1,17 @@
 window.SHARKS_DATA = {
-  "date": "2026-11-26",
-  "played": false,
-  "sharks_score": 0,
-  "opp_score": 0,
-  "opp_name": "",
-  "goals": 0,
-  "pp_goals": 0,
-  "opp_empty_pp": 0,
+  "date": "2026-11-27",
+  "played": true,
+  "sharks_score": 4,
+  "opp_score": 1,
+  "opp_name": "VGK",
+  "goals": 4,
+  "pp_goals": 3,
+  "opp_empty_pp": 3,
   "hat_tricks": 0,
-  "total_miles": 0.0,
-  "last_updated": "2026-11-27T15:01:28.703288-08:00",
-  "today_date": "2026-11-27",
-  "yesterday_game": null,
-  "latest_completed_game": {
-    "id": 2026020398,
-    "date": "2026-11-25",
-    "startTimeUTC": "2026-11-26T03:00:00Z",
-    "isHome": false,
-    "oppAbbrev": "ANA",
-    "oppName": "Ducks",
-    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "OFF",
-    "gameScheduleState": "OK",
-    "sharksScore": 0,
-    "oppScore": 7,
-    "result": "L",
-    "gameOutcome": "REG",
-    "goals": 0,
-    "oppPPGoals": 1,
-    "oppPPOpps": 2,
-    "oppEmptyPP": 1,
-    "oppPPSummary": "1/2",
-    "hatTricks": 0,
-    "hatTrickPlayers": [],
-    "goalScorers": [],
-    "milesBreakdown": {
-      "goalsMiles": 0.0,
-      "ppMiles": 0.25,
-      "hatTrickMiles": 0.0,
-      "totalMiles": 0.25
-    },
-    "totalMiles": 0.25
-  },
-  "next_game": {
+  "total_miles": 4.75,
+  "last_updated": "2026-11-28T13:55:21.559539-08:00",
+  "today_date": "2026-11-28",
+  "yesterday_game": {
     "id": 2026020410,
     "date": "2026-11-27",
     "startTimeUTC": "2026-11-27T21:00:00Z",
@@ -52,20 +20,132 @@ window.SHARKS_DATA = {
     "oppName": "Golden Knights",
     "oppLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
     "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "LIVE",
+    "gameState": "OFF",
+    "gameScheduleState": "OK",
+    "sharksScore": 4,
+    "oppScore": 1,
+    "result": "W",
+    "gameOutcome": "REG",
+    "goals": 4,
+    "oppPPGoals": 1,
+    "oppPPOpps": 4,
+    "oppEmptyPP": 3,
+    "oppPPSummary": "1/4",
+    "hatTricks": 0,
+    "hatTrickPlayers": [],
+    "goalScorers": [
+      {
+        "name": "M. Misa",
+        "period": 2,
+        "time": "15:51",
+        "strength": "ev"
+      },
+      {
+        "name": "A. Gaudette",
+        "period": 3,
+        "time": "05:22",
+        "strength": "ev"
+      },
+      {
+        "name": "Z. Ostapchuk",
+        "period": 3,
+        "time": "14:04",
+        "strength": "ev"
+      },
+      {
+        "name": "M. Celebrini",
+        "period": 3,
+        "time": "17:49",
+        "strength": "ev"
+      }
+    ],
+    "milesBreakdown": {
+      "goalsMiles": 4.0,
+      "ppMiles": 0.75,
+      "hatTrickMiles": 0.0,
+      "totalMiles": 4.75
+    },
+    "totalMiles": 4.75
+  },
+  "latest_completed_game": {
+    "id": 2026020410,
+    "date": "2026-11-27",
+    "startTimeUTC": "2026-11-27T21:00:00Z",
+    "isHome": true,
+    "oppAbbrev": "VGK",
+    "oppName": "Golden Knights",
+    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+    "gameState": "OFF",
+    "gameScheduleState": "OK",
+    "sharksScore": 4,
+    "oppScore": 1,
+    "result": "W",
+    "gameOutcome": "REG",
+    "goals": 4,
+    "oppPPGoals": 1,
+    "oppPPOpps": 4,
+    "oppEmptyPP": 3,
+    "oppPPSummary": "1/4",
+    "hatTricks": 0,
+    "hatTrickPlayers": [],
+    "goalScorers": [
+      {
+        "name": "M. Misa",
+        "period": 2,
+        "time": "15:51",
+        "strength": "ev"
+      },
+      {
+        "name": "A. Gaudette",
+        "period": 3,
+        "time": "05:22",
+        "strength": "ev"
+      },
+      {
+        "name": "Z. Ostapchuk",
+        "period": 3,
+        "time": "14:04",
+        "strength": "ev"
+      },
+      {
+        "name": "M. Celebrini",
+        "period": 3,
+        "time": "17:49",
+        "strength": "ev"
+      }
+    ],
+    "milesBreakdown": {
+      "goalsMiles": 4.0,
+      "ppMiles": 0.75,
+      "hatTrickMiles": 0.0,
+      "totalMiles": 4.75
+    },
+    "totalMiles": 4.75
+  },
+  "next_game": {
+    "id": 2026020425,
+    "date": "2026-11-28",
+    "startTimeUTC": "2026-11-29T02:00:00Z",
+    "isHome": false,
+    "oppAbbrev": "COL",
+    "oppName": "Avalanche",
+    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+    "gameState": "FUT",
     "gameScheduleState": "OK"
   },
   "season_summary": {
-    "total_miles": 109.0,
-    "games_played": 31,
-    "record": "13-15-3",
-    "wins": 13,
+    "total_miles": 113.75,
+    "games_played": 32,
+    "record": "14-15-3",
+    "wins": 14,
     "losses": 15,
     "ot_losses": 3,
-    "total_goals": 88,
-    "total_empty_pp": 76,
+    "total_goals": 92,
+    "total_empty_pp": 79,
     "total_hat_tricks": 1,
-    "avg_miles_per_game": 3.52
+    "avg_miles_per_game": 3.55
   },
   "games": [
     {
@@ -1583,8 +1663,52 @@ window.SHARKS_DATA = {
       "oppName": "Golden Knights",
       "oppLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
       "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-      "gameState": "LIVE",
-      "gameScheduleState": "OK"
+      "gameState": "OFF",
+      "gameScheduleState": "OK",
+      "sharksScore": 4,
+      "oppScore": 1,
+      "result": "W",
+      "gameOutcome": "REG",
+      "goals": 4,
+      "oppPPGoals": 1,
+      "oppPPOpps": 4,
+      "oppEmptyPP": 3,
+      "oppPPSummary": "1/4",
+      "hatTricks": 0,
+      "hatTrickPlayers": [],
+      "goalScorers": [
+        {
+          "name": "M. Misa",
+          "period": 2,
+          "time": "15:51",
+          "strength": "ev"
+        },
+        {
+          "name": "A. Gaudette",
+          "period": 3,
+          "time": "05:22",
+          "strength": "ev"
+        },
+        {
+          "name": "Z. Ostapchuk",
+          "period": 3,
+          "time": "14:04",
+          "strength": "ev"
+        },
+        {
+          "name": "M. Celebrini",
+          "period": 3,
+          "time": "17:49",
+          "strength": "ev"
+        }
+      ],
+      "milesBreakdown": {
+        "goalsMiles": 4.0,
+        "ppMiles": 0.75,
+        "hatTrickMiles": 0.0,
+        "totalMiles": 4.75
+      },
+      "totalMiles": 4.75
     },
     {
       "id": 2026020425,
