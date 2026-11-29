@@ -1,129 +1,17 @@
 window.SHARKS_DATA = {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "played": true,
-  "sharks_score": 4,
-  "opp_score": 1,
-  "opp_name": "VGK",
-  "goals": 4,
-  "pp_goals": 3,
-  "opp_empty_pp": 3,
+  "sharks_score": 3,
+  "opp_score": 6,
+  "opp_name": "COL",
+  "goals": 3,
+  "pp_goals": 4,
+  "opp_empty_pp": 4,
   "hat_tricks": 0,
-  "total_miles": 4.75,
-  "last_updated": "2026-11-28T13:55:21.559539-08:00",
-  "today_date": "2026-11-28",
+  "total_miles": 4.0,
+  "last_updated": "2026-11-29T13:57:25.530147-08:00",
+  "today_date": "2026-11-29",
   "yesterday_game": {
-    "id": 2026020410,
-    "date": "2026-11-27",
-    "startTimeUTC": "2026-11-27T21:00:00Z",
-    "isHome": true,
-    "oppAbbrev": "VGK",
-    "oppName": "Golden Knights",
-    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "OFF",
-    "gameScheduleState": "OK",
-    "sharksScore": 4,
-    "oppScore": 1,
-    "result": "W",
-    "gameOutcome": "REG",
-    "goals": 4,
-    "oppPPGoals": 1,
-    "oppPPOpps": 4,
-    "oppEmptyPP": 3,
-    "oppPPSummary": "1/4",
-    "hatTricks": 0,
-    "hatTrickPlayers": [],
-    "goalScorers": [
-      {
-        "name": "M. Misa",
-        "period": 2,
-        "time": "15:51",
-        "strength": "ev"
-      },
-      {
-        "name": "A. Gaudette",
-        "period": 3,
-        "time": "05:22",
-        "strength": "ev"
-      },
-      {
-        "name": "Z. Ostapchuk",
-        "period": 3,
-        "time": "14:04",
-        "strength": "ev"
-      },
-      {
-        "name": "M. Celebrini",
-        "period": 3,
-        "time": "17:49",
-        "strength": "ev"
-      }
-    ],
-    "milesBreakdown": {
-      "goalsMiles": 4.0,
-      "ppMiles": 0.75,
-      "hatTrickMiles": 0.0,
-      "totalMiles": 4.75
-    },
-    "totalMiles": 4.75
-  },
-  "latest_completed_game": {
-    "id": 2026020410,
-    "date": "2026-11-27",
-    "startTimeUTC": "2026-11-27T21:00:00Z",
-    "isHome": true,
-    "oppAbbrev": "VGK",
-    "oppName": "Golden Knights",
-    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "OFF",
-    "gameScheduleState": "OK",
-    "sharksScore": 4,
-    "oppScore": 1,
-    "result": "W",
-    "gameOutcome": "REG",
-    "goals": 4,
-    "oppPPGoals": 1,
-    "oppPPOpps": 4,
-    "oppEmptyPP": 3,
-    "oppPPSummary": "1/4",
-    "hatTricks": 0,
-    "hatTrickPlayers": [],
-    "goalScorers": [
-      {
-        "name": "M. Misa",
-        "period": 2,
-        "time": "15:51",
-        "strength": "ev"
-      },
-      {
-        "name": "A. Gaudette",
-        "period": 3,
-        "time": "05:22",
-        "strength": "ev"
-      },
-      {
-        "name": "Z. Ostapchuk",
-        "period": 3,
-        "time": "14:04",
-        "strength": "ev"
-      },
-      {
-        "name": "M. Celebrini",
-        "period": 3,
-        "time": "17:49",
-        "strength": "ev"
-      }
-    ],
-    "milesBreakdown": {
-      "goalsMiles": 4.0,
-      "ppMiles": 0.75,
-      "hatTrickMiles": 0.0,
-      "totalMiles": 4.75
-    },
-    "totalMiles": 4.75
-  },
-  "next_game": {
     "id": 2026020425,
     "date": "2026-11-28",
     "startTimeUTC": "2026-11-29T02:00:00Z",
@@ -132,20 +20,120 @@ window.SHARKS_DATA = {
     "oppName": "Avalanche",
     "oppLogo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
     "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+    "gameState": "OFF",
+    "gameScheduleState": "OK",
+    "sharksScore": 3,
+    "oppScore": 6,
+    "result": "L",
+    "gameOutcome": "REG",
+    "goals": 3,
+    "oppPPGoals": 0,
+    "oppPPOpps": 4,
+    "oppEmptyPP": 4,
+    "oppPPSummary": "0/4",
+    "hatTricks": 0,
+    "hatTrickPlayers": [],
+    "goalScorers": [
+      {
+        "name": "I. Stenberg",
+        "period": 2,
+        "time": "07:17",
+        "strength": "ev"
+      },
+      {
+        "name": "M. Celebrini",
+        "period": 2,
+        "time": "16:04",
+        "strength": "ev"
+      },
+      {
+        "name": "W. Smith",
+        "period": 3,
+        "time": "09:25",
+        "strength": "ev"
+      }
+    ],
+    "milesBreakdown": {
+      "goalsMiles": 3.0,
+      "ppMiles": 1.0,
+      "hatTrickMiles": 0.0,
+      "totalMiles": 4.0
+    },
+    "totalMiles": 4.0
+  },
+  "latest_completed_game": {
+    "id": 2026020425,
+    "date": "2026-11-28",
+    "startTimeUTC": "2026-11-29T02:00:00Z",
+    "isHome": false,
+    "oppAbbrev": "COL",
+    "oppName": "Avalanche",
+    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+    "gameState": "OFF",
+    "gameScheduleState": "OK",
+    "sharksScore": 3,
+    "oppScore": 6,
+    "result": "L",
+    "gameOutcome": "REG",
+    "goals": 3,
+    "oppPPGoals": 0,
+    "oppPPOpps": 4,
+    "oppEmptyPP": 4,
+    "oppPPSummary": "0/4",
+    "hatTricks": 0,
+    "hatTrickPlayers": [],
+    "goalScorers": [
+      {
+        "name": "I. Stenberg",
+        "period": 2,
+        "time": "07:17",
+        "strength": "ev"
+      },
+      {
+        "name": "M. Celebrini",
+        "period": 2,
+        "time": "16:04",
+        "strength": "ev"
+      },
+      {
+        "name": "W. Smith",
+        "period": 3,
+        "time": "09:25",
+        "strength": "ev"
+      }
+    ],
+    "milesBreakdown": {
+      "goalsMiles": 3.0,
+      "ppMiles": 1.0,
+      "hatTrickMiles": 0.0,
+      "totalMiles": 4.0
+    },
+    "totalMiles": 4.0
+  },
+  "next_game": {
+    "id": 2026020437,
+    "date": "2026-12-01",
+    "startTimeUTC": "2026-12-02T00:30:00Z",
+    "isHome": false,
+    "oppAbbrev": "NJD",
+    "oppName": "Devils",
+    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
+    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
     "gameState": "FUT",
     "gameScheduleState": "OK"
   },
   "season_summary": {
-    "total_miles": 113.75,
-    "games_played": 32,
-    "record": "14-15-3",
+    "total_miles": 117.75,
+    "games_played": 33,
+    "record": "14-16-3",
     "wins": 14,
-    "losses": 15,
+    "losses": 16,
     "ot_losses": 3,
-    "total_goals": 92,
-    "total_empty_pp": 79,
+    "total_goals": 95,
+    "total_empty_pp": 83,
     "total_hat_tricks": 1,
-    "avg_miles_per_game": 3.55
+    "avg_miles_per_game": 3.57
   },
   "games": [
     {
@@ -1719,8 +1707,46 @@ window.SHARKS_DATA = {
       "oppName": "Avalanche",
       "oppLogo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
       "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-      "gameState": "FUT",
-      "gameScheduleState": "OK"
+      "gameState": "OFF",
+      "gameScheduleState": "OK",
+      "sharksScore": 3,
+      "oppScore": 6,
+      "result": "L",
+      "gameOutcome": "REG",
+      "goals": 3,
+      "oppPPGoals": 0,
+      "oppPPOpps": 4,
+      "oppEmptyPP": 4,
+      "oppPPSummary": "0/4",
+      "hatTricks": 0,
+      "hatTrickPlayers": [],
+      "goalScorers": [
+        {
+          "name": "I. Stenberg",
+          "period": 2,
+          "time": "07:17",
+          "strength": "ev"
+        },
+        {
+          "name": "M. Celebrini",
+          "period": 2,
+          "time": "16:04",
+          "strength": "ev"
+        },
+        {
+          "name": "W. Smith",
+          "period": 3,
+          "time": "09:25",
+          "strength": "ev"
+        }
+      ],
+      "milesBreakdown": {
+        "goalsMiles": 3.0,
+        "ppMiles": 1.0,
+        "hatTrickMiles": 0.0,
+        "totalMiles": 4.0
+      },
+      "totalMiles": 4.0
     },
     {
       "id": 2026020437,
