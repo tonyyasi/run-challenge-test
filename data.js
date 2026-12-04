@@ -1,62 +1,17 @@
 window.SHARKS_DATA = {
-  "date": "2026-12-02",
-  "played": false,
-  "sharks_score": 0,
-  "opp_score": 0,
-  "opp_name": "",
-  "goals": 0,
+  "date": "2026-12-03",
+  "played": true,
+  "sharks_score": 3,
+  "opp_score": 10,
+  "opp_name": "NYR",
+  "goals": 3,
   "pp_goals": 0,
   "opp_empty_pp": 0,
   "hat_tricks": 0,
-  "total_miles": 0.0,
-  "last_updated": "2026-12-03T08:56:11.921213-08:00",
-  "today_date": "2026-12-03",
-  "yesterday_game": null,
-  "latest_completed_game": {
-    "id": 2026020437,
-    "date": "2026-12-01",
-    "startTimeUTC": "2026-12-02T00:30:00Z",
-    "isHome": false,
-    "oppAbbrev": "NJD",
-    "oppName": "Devils",
-    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "OFF",
-    "gameScheduleState": "OK",
-    "sharksScore": 2,
-    "oppScore": 5,
-    "result": "L",
-    "gameOutcome": "REG",
-    "goals": 2,
-    "oppPPGoals": 3,
-    "oppPPOpps": 5,
-    "oppEmptyPP": 2,
-    "oppPPSummary": "3/5",
-    "hatTricks": 0,
-    "hatTrickPlayers": [],
-    "goalScorers": [
-      {
-        "name": "M. Celebrini",
-        "period": 1,
-        "time": "06:32",
-        "strength": "ev"
-      },
-      {
-        "name": "A. Wennberg",
-        "period": 3,
-        "time": "13:35",
-        "strength": "pp"
-      }
-    ],
-    "milesBreakdown": {
-      "goalsMiles": 2.0,
-      "ppMiles": 0.5,
-      "hatTrickMiles": 0.0,
-      "totalMiles": 2.5
-    },
-    "totalMiles": 2.5
-  },
-  "next_game": {
+  "total_miles": 3.0,
+  "last_updated": "2026-12-04T14:13:28.767191-08:00",
+  "today_date": "2026-12-04",
+  "yesterday_game": {
     "id": 2026020451,
     "date": "2026-12-03",
     "startTimeUTC": "2026-12-04T00:00:00Z",
@@ -65,20 +20,120 @@ window.SHARKS_DATA = {
     "oppName": "Rangers",
     "oppLogo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
     "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+    "gameState": "OFF",
+    "gameScheduleState": "OK",
+    "sharksScore": 3,
+    "oppScore": 10,
+    "result": "L",
+    "gameOutcome": "REG",
+    "goals": 3,
+    "oppPPGoals": 3,
+    "oppPPOpps": 3,
+    "oppEmptyPP": 0,
+    "oppPPSummary": "3/3",
+    "hatTricks": 0,
+    "hatTrickPlayers": [],
+    "goalScorers": [
+      {
+        "name": "M. Marchment",
+        "period": 1,
+        "time": "15:41",
+        "strength": "pp"
+      },
+      {
+        "name": "A. Wennberg",
+        "period": 2,
+        "time": "00:18",
+        "strength": "ev"
+      },
+      {
+        "name": "M. Celebrini",
+        "period": 2,
+        "time": "14:51",
+        "strength": "ev"
+      }
+    ],
+    "milesBreakdown": {
+      "goalsMiles": 3.0,
+      "ppMiles": 0.0,
+      "hatTrickMiles": 0.0,
+      "totalMiles": 3.0
+    },
+    "totalMiles": 3.0
+  },
+  "latest_completed_game": {
+    "id": 2026020451,
+    "date": "2026-12-03",
+    "startTimeUTC": "2026-12-04T00:00:00Z",
+    "isHome": false,
+    "oppAbbrev": "NYR",
+    "oppName": "Rangers",
+    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
+    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+    "gameState": "OFF",
+    "gameScheduleState": "OK",
+    "sharksScore": 3,
+    "oppScore": 10,
+    "result": "L",
+    "gameOutcome": "REG",
+    "goals": 3,
+    "oppPPGoals": 3,
+    "oppPPOpps": 3,
+    "oppEmptyPP": 0,
+    "oppPPSummary": "3/3",
+    "hatTricks": 0,
+    "hatTrickPlayers": [],
+    "goalScorers": [
+      {
+        "name": "M. Marchment",
+        "period": 1,
+        "time": "15:41",
+        "strength": "pp"
+      },
+      {
+        "name": "A. Wennberg",
+        "period": 2,
+        "time": "00:18",
+        "strength": "ev"
+      },
+      {
+        "name": "M. Celebrini",
+        "period": 2,
+        "time": "14:51",
+        "strength": "ev"
+      }
+    ],
+    "milesBreakdown": {
+      "goalsMiles": 3.0,
+      "ppMiles": 0.0,
+      "hatTrickMiles": 0.0,
+      "totalMiles": 3.0
+    },
+    "totalMiles": 3.0
+  },
+  "next_game": {
+    "id": 2026020460,
+    "date": "2026-12-04",
+    "startTimeUTC": "2026-12-05T00:00:00Z",
+    "isHome": false,
+    "oppAbbrev": "NYI",
+    "oppName": "Islanders",
+    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
+    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
     "gameState": "FUT",
     "gameScheduleState": "OK"
   },
   "season_summary": {
-    "total_miles": 120.25,
-    "games_played": 34,
-    "record": "14-17-3",
+    "total_miles": 123.25,
+    "games_played": 35,
+    "record": "14-18-3",
     "wins": 14,
-    "losses": 17,
+    "losses": 18,
     "ot_losses": 3,
-    "total_goals": 97,
+    "total_goals": 100,
     "total_empty_pp": 85,
     "total_hat_tricks": 1,
-    "avg_miles_per_game": 3.54
+    "avg_miles_per_game": 3.52
   },
   "games": [
     {
@@ -1746,8 +1801,46 @@ window.SHARKS_DATA = {
       "oppName": "Rangers",
       "oppLogo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
       "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-      "gameState": "FUT",
-      "gameScheduleState": "OK"
+      "gameState": "OFF",
+      "gameScheduleState": "OK",
+      "sharksScore": 3,
+      "oppScore": 10,
+      "result": "L",
+      "gameOutcome": "REG",
+      "goals": 3,
+      "oppPPGoals": 3,
+      "oppPPOpps": 3,
+      "oppEmptyPP": 0,
+      "oppPPSummary": "3/3",
+      "hatTricks": 0,
+      "hatTrickPlayers": [],
+      "goalScorers": [
+        {
+          "name": "M. Marchment",
+          "period": 1,
+          "time": "15:41",
+          "strength": "pp"
+        },
+        {
+          "name": "A. Wennberg",
+          "period": 2,
+          "time": "00:18",
+          "strength": "ev"
+        },
+        {
+          "name": "M. Celebrini",
+          "period": 2,
+          "time": "14:51",
+          "strength": "ev"
+        }
+      ],
+      "milesBreakdown": {
+        "goalsMiles": 3.0,
+        "ppMiles": 0.0,
+        "hatTrickMiles": 0.0,
+        "totalMiles": 3.0
+      },
+      "totalMiles": 3.0
     },
     {
       "id": 2026020460,
