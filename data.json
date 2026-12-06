@@ -1,66 +1,17 @@
 {
-  "date": "2026-12-04",
-  "played": true,
-  "sharks_score": 3,
-  "opp_score": 2,
-  "opp_name": "NYI",
-  "goals": 3,
-  "pp_goals": 3,
-  "opp_empty_pp": 3,
+  "date": "2026-12-05",
+  "played": false,
+  "sharks_score": 0,
+  "opp_score": 0,
+  "opp_name": "",
+  "goals": 0,
+  "pp_goals": 0,
+  "opp_empty_pp": 0,
   "hat_tricks": 0,
-  "total_miles": 3.75,
-  "last_updated": "2026-12-05T14:03:00.065724-08:00",
-  "today_date": "2026-12-05",
-  "yesterday_game": {
-    "id": 2026020460,
-    "date": "2026-12-04",
-    "startTimeUTC": "2026-12-05T00:00:00Z",
-    "isHome": false,
-    "oppAbbrev": "NYI",
-    "oppName": "Islanders",
-    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "OFF",
-    "gameScheduleState": "OK",
-    "sharksScore": 3,
-    "oppScore": 2,
-    "result": "W",
-    "gameOutcome": "REG",
-    "goals": 3,
-    "oppPPGoals": 1,
-    "oppPPOpps": 4,
-    "oppEmptyPP": 3,
-    "oppPPSummary": "1/4",
-    "hatTricks": 0,
-    "hatTrickPlayers": [],
-    "goalScorers": [
-      {
-        "name": "M. Marchment",
-        "period": 2,
-        "time": "10:07",
-        "strength": "ev"
-      },
-      {
-        "name": "M. Celebrini",
-        "period": 2,
-        "time": "15:30",
-        "strength": "pp"
-      },
-      {
-        "name": "M. Marchment",
-        "period": 2,
-        "time": "19:21",
-        "strength": "ev"
-      }
-    ],
-    "milesBreakdown": {
-      "goalsMiles": 3.0,
-      "ppMiles": 0.75,
-      "hatTrickMiles": 0.0,
-      "totalMiles": 3.75
-    },
-    "totalMiles": 3.75
-  },
+  "total_miles": 0.0,
+  "last_updated": "2026-12-06T14:06:53.136575-08:00",
+  "today_date": "2026-12-06",
+  "yesterday_game": null,
   "latest_completed_game": {
     "id": 2026020460,
     "date": "2026-12-04",
@@ -120,7 +71,7 @@
     "oppName": "Penguins",
     "oppLogo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
     "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "FUT",
+    "gameState": "LIVE",
     "gameScheduleState": "OK"
   },
   "season_summary": {
@@ -1901,7 +1852,7 @@
       "oppName": "Penguins",
       "oppLogo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
       "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-      "gameState": "FUT",
+      "gameState": "LIVE",
       "gameScheduleState": "OK"
     },
     {
