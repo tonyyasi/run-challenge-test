@@ -1,68 +1,17 @@
 window.SHARKS_DATA = {
-  "date": "2026-12-05",
-  "played": false,
-  "sharks_score": 0,
-  "opp_score": 0,
-  "opp_name": "",
-  "goals": 0,
-  "pp_goals": 0,
-  "opp_empty_pp": 0,
+  "date": "2026-12-06",
+  "played": true,
+  "sharks_score": 2,
+  "opp_score": 3,
+  "opp_name": "PIT",
+  "goals": 2,
+  "pp_goals": 1,
+  "opp_empty_pp": 1,
   "hat_tricks": 0,
-  "total_miles": 0.0,
-  "last_updated": "2026-12-06T14:06:53.136575-08:00",
-  "today_date": "2026-12-06",
-  "yesterday_game": null,
-  "latest_completed_game": {
-    "id": 2026020460,
-    "date": "2026-12-04",
-    "startTimeUTC": "2026-12-05T00:00:00Z",
-    "isHome": false,
-    "oppAbbrev": "NYI",
-    "oppName": "Islanders",
-    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "OFF",
-    "gameScheduleState": "OK",
-    "sharksScore": 3,
-    "oppScore": 2,
-    "result": "W",
-    "gameOutcome": "REG",
-    "goals": 3,
-    "oppPPGoals": 1,
-    "oppPPOpps": 4,
-    "oppEmptyPP": 3,
-    "oppPPSummary": "1/4",
-    "hatTricks": 0,
-    "hatTrickPlayers": [],
-    "goalScorers": [
-      {
-        "name": "M. Marchment",
-        "period": 2,
-        "time": "10:07",
-        "strength": "ev"
-      },
-      {
-        "name": "M. Celebrini",
-        "period": 2,
-        "time": "15:30",
-        "strength": "pp"
-      },
-      {
-        "name": "M. Marchment",
-        "period": 2,
-        "time": "19:21",
-        "strength": "ev"
-      }
-    ],
-    "milesBreakdown": {
-      "goalsMiles": 3.0,
-      "ppMiles": 0.75,
-      "hatTrickMiles": 0.0,
-      "totalMiles": 3.75
-    },
-    "totalMiles": 3.75
-  },
-  "next_game": {
+  "total_miles": 2.25,
+  "last_updated": "2026-12-07T19:51:30.244310-08:00",
+  "today_date": "2026-12-07",
+  "yesterday_game": {
     "id": 2026020476,
     "date": "2026-12-06",
     "startTimeUTC": "2026-12-06T20:00:00Z",
@@ -71,20 +20,108 @@ window.SHARKS_DATA = {
     "oppName": "Penguins",
     "oppLogo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
     "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "LIVE",
+    "gameState": "OFF",
+    "gameScheduleState": "OK",
+    "sharksScore": 2,
+    "oppScore": 3,
+    "result": "L",
+    "gameOutcome": "OT",
+    "goals": 2,
+    "oppPPGoals": 1,
+    "oppPPOpps": 2,
+    "oppEmptyPP": 1,
+    "oppPPSummary": "1/2",
+    "hatTricks": 0,
+    "hatTrickPlayers": [],
+    "goalScorers": [
+      {
+        "name": "W. Smith",
+        "period": 1,
+        "time": "19:07",
+        "strength": "ev"
+      },
+      {
+        "name": "I. Stenberg",
+        "period": 2,
+        "time": "10:55",
+        "strength": "pp"
+      }
+    ],
+    "milesBreakdown": {
+      "goalsMiles": 2.0,
+      "ppMiles": 0.25,
+      "hatTrickMiles": 0.0,
+      "totalMiles": 2.25
+    },
+    "totalMiles": 2.25
+  },
+  "latest_completed_game": {
+    "id": 2026020476,
+    "date": "2026-12-06",
+    "startTimeUTC": "2026-12-06T20:00:00Z",
+    "isHome": false,
+    "oppAbbrev": "PIT",
+    "oppName": "Penguins",
+    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
+    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+    "gameState": "OFF",
+    "gameScheduleState": "OK",
+    "sharksScore": 2,
+    "oppScore": 3,
+    "result": "L",
+    "gameOutcome": "OT",
+    "goals": 2,
+    "oppPPGoals": 1,
+    "oppPPOpps": 2,
+    "oppEmptyPP": 1,
+    "oppPPSummary": "1/2",
+    "hatTricks": 0,
+    "hatTrickPlayers": [],
+    "goalScorers": [
+      {
+        "name": "W. Smith",
+        "period": 1,
+        "time": "19:07",
+        "strength": "ev"
+      },
+      {
+        "name": "I. Stenberg",
+        "period": 2,
+        "time": "10:55",
+        "strength": "pp"
+      }
+    ],
+    "milesBreakdown": {
+      "goalsMiles": 2.0,
+      "ppMiles": 0.25,
+      "hatTrickMiles": 0.0,
+      "totalMiles": 2.25
+    },
+    "totalMiles": 2.25
+  },
+  "next_game": {
+    "id": 2026020495,
+    "date": "2026-12-08",
+    "startTimeUTC": "2026-12-09T03:00:00Z",
+    "isHome": true,
+    "oppAbbrev": "SEA",
+    "oppName": "Kraken",
+    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+    "gameState": "FUT",
     "gameScheduleState": "OK"
   },
   "season_summary": {
-    "total_miles": 127.0,
-    "games_played": 36,
-    "record": "15-18-3",
+    "total_miles": 129.25,
+    "games_played": 37,
+    "record": "15-18-4",
     "wins": 15,
     "losses": 18,
-    "ot_losses": 3,
-    "total_goals": 103,
-    "total_empty_pp": 88,
+    "ot_losses": 4,
+    "total_goals": 105,
+    "total_empty_pp": 89,
     "total_hat_tricks": 1,
-    "avg_miles_per_game": 3.53
+    "avg_miles_per_game": 3.49
   },
   "games": [
     {
@@ -1852,8 +1889,40 @@ window.SHARKS_DATA = {
       "oppName": "Penguins",
       "oppLogo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
       "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-      "gameState": "LIVE",
-      "gameScheduleState": "OK"
+      "gameState": "OFF",
+      "gameScheduleState": "OK",
+      "sharksScore": 2,
+      "oppScore": 3,
+      "result": "L",
+      "gameOutcome": "OT",
+      "goals": 2,
+      "oppPPGoals": 1,
+      "oppPPOpps": 2,
+      "oppEmptyPP": 1,
+      "oppPPSummary": "1/2",
+      "hatTricks": 0,
+      "hatTrickPlayers": [],
+      "goalScorers": [
+        {
+          "name": "W. Smith",
+          "period": 1,
+          "time": "19:07",
+          "strength": "ev"
+        },
+        {
+          "name": "I. Stenberg",
+          "period": 2,
+          "time": "10:55",
+          "strength": "pp"
+        }
+      ],
+      "milesBreakdown": {
+        "goalsMiles": 2.0,
+        "ppMiles": 0.25,
+        "hatTrickMiles": 0.0,
+        "totalMiles": 2.25
+      },
+      "totalMiles": 2.25
     },
     {
       "id": 2026020495,
