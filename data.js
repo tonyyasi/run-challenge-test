@@ -1,141 +1,17 @@
 window.SHARKS_DATA = {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "played": true,
-  "sharks_score": 5,
-  "opp_score": 4,
-  "opp_name": "SEA",
-  "goals": 5,
+  "sharks_score": 3,
+  "opp_score": 6,
+  "opp_name": "LAK",
+  "goals": 3,
   "pp_goals": 2,
   "opp_empty_pp": 2,
   "hat_tricks": 0,
-  "total_miles": 5.5,
-  "last_updated": "2026-12-09T21:20:22.065896-08:00",
-  "today_date": "2026-12-09",
+  "total_miles": 3.5,
+  "last_updated": "2026-12-10T23:21:22.471550-08:00",
+  "today_date": "2026-12-10",
   "yesterday_game": {
-    "id": 2026020495,
-    "date": "2026-12-08",
-    "startTimeUTC": "2026-12-09T03:00:00Z",
-    "isHome": true,
-    "oppAbbrev": "SEA",
-    "oppName": "Kraken",
-    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
-    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "OFF",
-    "gameScheduleState": "OK",
-    "sharksScore": 5,
-    "oppScore": 4,
-    "result": "W",
-    "gameOutcome": "OT",
-    "goals": 5,
-    "oppPPGoals": 1,
-    "oppPPOpps": 3,
-    "oppEmptyPP": 2,
-    "oppPPSummary": "1/3",
-    "hatTricks": 0,
-    "hatTrickPlayers": [],
-    "goalScorers": [
-      {
-        "name": "T. Toffoli",
-        "period": 1,
-        "time": "11:04",
-        "strength": "ev"
-      },
-      {
-        "name": "T. Toffoli",
-        "period": 3,
-        "time": "03:27",
-        "strength": "ev"
-      },
-      {
-        "name": "A. Wennberg",
-        "period": 3,
-        "time": "08:03",
-        "strength": "pp"
-      },
-      {
-        "name": "I. Stenberg",
-        "period": 3,
-        "time": "09:56",
-        "strength": "ev"
-      },
-      {
-        "name": "W. Smith",
-        "period": 4,
-        "time": "03:53",
-        "strength": "ev"
-      }
-    ],
-    "milesBreakdown": {
-      "goalsMiles": 5.0,
-      "ppMiles": 0.5,
-      "hatTrickMiles": 0.0,
-      "totalMiles": 5.5
-    },
-    "totalMiles": 5.5
-  },
-  "latest_completed_game": {
-    "id": 2026020495,
-    "date": "2026-12-08",
-    "startTimeUTC": "2026-12-09T03:00:00Z",
-    "isHome": true,
-    "oppAbbrev": "SEA",
-    "oppName": "Kraken",
-    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
-    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "OFF",
-    "gameScheduleState": "OK",
-    "sharksScore": 5,
-    "oppScore": 4,
-    "result": "W",
-    "gameOutcome": "OT",
-    "goals": 5,
-    "oppPPGoals": 1,
-    "oppPPOpps": 3,
-    "oppEmptyPP": 2,
-    "oppPPSummary": "1/3",
-    "hatTricks": 0,
-    "hatTrickPlayers": [],
-    "goalScorers": [
-      {
-        "name": "T. Toffoli",
-        "period": 1,
-        "time": "11:04",
-        "strength": "ev"
-      },
-      {
-        "name": "T. Toffoli",
-        "period": 3,
-        "time": "03:27",
-        "strength": "ev"
-      },
-      {
-        "name": "A. Wennberg",
-        "period": 3,
-        "time": "08:03",
-        "strength": "pp"
-      },
-      {
-        "name": "I. Stenberg",
-        "period": 3,
-        "time": "09:56",
-        "strength": "ev"
-      },
-      {
-        "name": "W. Smith",
-        "period": 4,
-        "time": "03:53",
-        "strength": "ev"
-      }
-    ],
-    "milesBreakdown": {
-      "goalsMiles": 5.0,
-      "ppMiles": 0.5,
-      "hatTrickMiles": 0.0,
-      "totalMiles": 5.5
-    },
-    "totalMiles": 5.5
-  },
-  "next_game": {
     "id": 2026020498,
     "date": "2026-12-09",
     "startTimeUTC": "2026-12-10T02:30:00Z",
@@ -144,20 +20,120 @@ window.SHARKS_DATA = {
     "oppName": "Kings",
     "oppLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
     "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "CRIT",
+    "gameState": "OFF",
+    "gameScheduleState": "OK",
+    "sharksScore": 3,
+    "oppScore": 6,
+    "result": "L",
+    "gameOutcome": "REG",
+    "goals": 3,
+    "oppPPGoals": 2,
+    "oppPPOpps": 4,
+    "oppEmptyPP": 2,
+    "oppPPSummary": "2/4",
+    "hatTricks": 0,
+    "hatTrickPlayers": [],
+    "goalScorers": [
+      {
+        "name": "I. Stenberg",
+        "period": 1,
+        "time": "01:46",
+        "strength": "pp"
+      },
+      {
+        "name": "B. Goodrow",
+        "period": 3,
+        "time": "07:29",
+        "strength": "ev"
+      },
+      {
+        "name": "K. Sherwood",
+        "period": 3,
+        "time": "14:24",
+        "strength": "pp"
+      }
+    ],
+    "milesBreakdown": {
+      "goalsMiles": 3.0,
+      "ppMiles": 0.5,
+      "hatTrickMiles": 0.0,
+      "totalMiles": 3.5
+    },
+    "totalMiles": 3.5
+  },
+  "latest_completed_game": {
+    "id": 2026020498,
+    "date": "2026-12-09",
+    "startTimeUTC": "2026-12-10T02:30:00Z",
+    "isHome": false,
+    "oppAbbrev": "LAK",
+    "oppName": "Kings",
+    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+    "gameState": "OFF",
+    "gameScheduleState": "OK",
+    "sharksScore": 3,
+    "oppScore": 6,
+    "result": "L",
+    "gameOutcome": "REG",
+    "goals": 3,
+    "oppPPGoals": 2,
+    "oppPPOpps": 4,
+    "oppEmptyPP": 2,
+    "oppPPSummary": "2/4",
+    "hatTricks": 0,
+    "hatTrickPlayers": [],
+    "goalScorers": [
+      {
+        "name": "I. Stenberg",
+        "period": 1,
+        "time": "01:46",
+        "strength": "pp"
+      },
+      {
+        "name": "B. Goodrow",
+        "period": 3,
+        "time": "07:29",
+        "strength": "ev"
+      },
+      {
+        "name": "K. Sherwood",
+        "period": 3,
+        "time": "14:24",
+        "strength": "pp"
+      }
+    ],
+    "milesBreakdown": {
+      "goalsMiles": 3.0,
+      "ppMiles": 0.5,
+      "hatTrickMiles": 0.0,
+      "totalMiles": 3.5
+    },
+    "totalMiles": 3.5
+  },
+  "next_game": {
+    "id": 2026020513,
+    "date": "2026-12-11",
+    "startTimeUTC": "2026-12-12T03:00:00Z",
+    "isHome": true,
+    "oppAbbrev": "LAK",
+    "oppName": "Kings",
+    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+    "gameState": "FUT",
     "gameScheduleState": "OK"
   },
   "season_summary": {
-    "total_miles": 134.75,
-    "games_played": 38,
-    "record": "16-18-4",
+    "total_miles": 138.25,
+    "games_played": 39,
+    "record": "16-19-4",
     "wins": 16,
-    "losses": 18,
+    "losses": 19,
     "ot_losses": 4,
-    "total_goals": 110,
-    "total_empty_pp": 91,
+    "total_goals": 113,
+    "total_empty_pp": 93,
     "total_hat_tricks": 1,
-    "avg_miles_per_game": 3.55
+    "avg_miles_per_game": 3.54
   },
   "games": [
     {
@@ -2031,8 +2007,46 @@ window.SHARKS_DATA = {
       "oppName": "Kings",
       "oppLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
       "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-      "gameState": "CRIT",
-      "gameScheduleState": "OK"
+      "gameState": "OFF",
+      "gameScheduleState": "OK",
+      "sharksScore": 3,
+      "oppScore": 6,
+      "result": "L",
+      "gameOutcome": "REG",
+      "goals": 3,
+      "oppPPGoals": 2,
+      "oppPPOpps": 4,
+      "oppEmptyPP": 2,
+      "oppPPSummary": "2/4",
+      "hatTricks": 0,
+      "hatTrickPlayers": [],
+      "goalScorers": [
+        {
+          "name": "I. Stenberg",
+          "period": 1,
+          "time": "01:46",
+          "strength": "pp"
+        },
+        {
+          "name": "B. Goodrow",
+          "period": 3,
+          "time": "07:29",
+          "strength": "ev"
+        },
+        {
+          "name": "K. Sherwood",
+          "period": 3,
+          "time": "14:24",
+          "strength": "pp"
+        }
+      ],
+      "milesBreakdown": {
+        "goalsMiles": 3.0,
+        "ppMiles": 0.5,
+        "hatTrickMiles": 0.0,
+        "totalMiles": 3.5
+      },
+      "totalMiles": 3.5
     },
     {
       "id": 2026020513,
