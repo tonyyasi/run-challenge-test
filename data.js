@@ -9,7 +9,7 @@ window.SHARKS_DATA = {
   "opp_empty_pp": 2,
   "hat_tricks": 0,
   "total_miles": 5.5,
-  "last_updated": "2026-12-15T03:44:30.366404-08:00",
+  "last_updated": "2026-12-15T23:13:09.160536-08:00",
   "today_date": "2026-12-15",
   "yesterday_game": {
     "id": 2026020535,
