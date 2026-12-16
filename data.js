@@ -1,78 +1,17 @@
 window.SHARKS_DATA = {
-  "date": "2026-12-14",
-  "played": true,
-  "sharks_score": 5,
-  "opp_score": 2,
-  "opp_name": "VAN",
-  "goals": 5,
-  "pp_goals": 2,
-  "opp_empty_pp": 2,
+  "date": "2026-12-15",
+  "played": false,
+  "sharks_score": 0,
+  "opp_score": 0,
+  "opp_name": "",
+  "goals": 0,
+  "pp_goals": 0,
+  "opp_empty_pp": 0,
   "hat_tricks": 0,
-  "total_miles": 5.5,
-  "last_updated": "2026-12-15T23:13:09.160536-08:00",
-  "today_date": "2026-12-15",
-  "yesterday_game": {
-    "id": 2026020535,
-    "date": "2026-12-14",
-    "startTimeUTC": "2026-12-15T03:00:00Z",
-    "isHome": true,
-    "oppAbbrev": "VAN",
-    "oppName": "Canucks",
-    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "OFF",
-    "gameScheduleState": "OK",
-    "sharksScore": 5,
-    "oppScore": 2,
-    "result": "W",
-    "gameOutcome": "REG",
-    "goals": 5,
-    "oppPPGoals": 1,
-    "oppPPOpps": 3,
-    "oppEmptyPP": 2,
-    "oppPPSummary": "1/3",
-    "hatTricks": 0,
-    "hatTrickPlayers": [],
-    "goalScorers": [
-      {
-        "name": "L. Cagnoni",
-        "period": 1,
-        "time": "01:50",
-        "strength": "ev"
-      },
-      {
-        "name": "W. Smith",
-        "period": 1,
-        "time": "19:13",
-        "strength": "ev"
-      },
-      {
-        "name": "I. Stenberg",
-        "period": 2,
-        "time": "03:57",
-        "strength": "ev"
-      },
-      {
-        "name": "W. Smith",
-        "period": 3,
-        "time": "04:23",
-        "strength": "pp"
-      },
-      {
-        "name": "K. Sherwood",
-        "period": 3,
-        "time": "19:20",
-        "strength": "ev"
-      }
-    ],
-    "milesBreakdown": {
-      "goalsMiles": 5.0,
-      "ppMiles": 0.5,
-      "hatTrickMiles": 0.0,
-      "totalMiles": 5.5
-    },
-    "totalMiles": 5.5
-  },
+  "total_miles": 0.0,
+  "last_updated": "2026-12-16T14:25:27.768109-08:00",
+  "today_date": "2026-12-16",
+  "yesterday_game": null,
   "latest_completed_game": {
     "id": 2026020535,
     "date": "2026-12-14",
