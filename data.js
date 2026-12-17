@@ -1,80 +1,17 @@
 window.SHARKS_DATA = {
-  "date": "2026-12-15",
-  "played": false,
-  "sharks_score": 0,
-  "opp_score": 0,
-  "opp_name": "",
-  "goals": 0,
-  "pp_goals": 0,
-  "opp_empty_pp": 0,
+  "date": "2026-12-16",
+  "played": true,
+  "sharks_score": 4,
+  "opp_score": 3,
+  "opp_name": "VGK",
+  "goals": 4,
+  "pp_goals": 1,
+  "opp_empty_pp": 1,
   "hat_tricks": 0,
-  "total_miles": 0.0,
-  "last_updated": "2026-12-16T14:25:27.768109-08:00",
-  "today_date": "2026-12-16",
-  "yesterday_game": null,
-  "latest_completed_game": {
-    "id": 2026020535,
-    "date": "2026-12-14",
-    "startTimeUTC": "2026-12-15T03:00:00Z",
-    "isHome": true,
-    "oppAbbrev": "VAN",
-    "oppName": "Canucks",
-    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "OFF",
-    "gameScheduleState": "OK",
-    "sharksScore": 5,
-    "oppScore": 2,
-    "result": "W",
-    "gameOutcome": "REG",
-    "goals": 5,
-    "oppPPGoals": 1,
-    "oppPPOpps": 3,
-    "oppEmptyPP": 2,
-    "oppPPSummary": "1/3",
-    "hatTricks": 0,
-    "hatTrickPlayers": [],
-    "goalScorers": [
-      {
-        "name": "L. Cagnoni",
-        "period": 1,
-        "time": "01:50",
-        "strength": "ev"
-      },
-      {
-        "name": "W. Smith",
-        "period": 1,
-        "time": "19:13",
-        "strength": "ev"
-      },
-      {
-        "name": "I. Stenberg",
-        "period": 2,
-        "time": "03:57",
-        "strength": "ev"
-      },
-      {
-        "name": "W. Smith",
-        "period": 3,
-        "time": "04:23",
-        "strength": "pp"
-      },
-      {
-        "name": "K. Sherwood",
-        "period": 3,
-        "time": "19:20",
-        "strength": "ev"
-      }
-    ],
-    "milesBreakdown": {
-      "goalsMiles": 5.0,
-      "ppMiles": 0.5,
-      "hatTrickMiles": 0.0,
-      "totalMiles": 5.5
-    },
-    "totalMiles": 5.5
-  },
-  "next_game": {
+  "total_miles": 4.25,
+  "last_updated": "2026-12-17T11:26:00.201767-08:00",
+  "today_date": "2026-12-17",
+  "yesterday_game": {
     "id": 2026020550,
     "date": "2026-12-16",
     "startTimeUTC": "2026-12-17T03:00:00Z",
@@ -83,20 +20,132 @@ window.SHARKS_DATA = {
     "oppName": "Golden Knights",
     "oppLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
     "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+    "gameState": "OFF",
+    "gameScheduleState": "OK",
+    "sharksScore": 4,
+    "oppScore": 3,
+    "result": "W",
+    "gameOutcome": "SO",
+    "goals": 4,
+    "oppPPGoals": 2,
+    "oppPPOpps": 3,
+    "oppEmptyPP": 1,
+    "oppPPSummary": "2/3",
+    "hatTricks": 0,
+    "hatTrickPlayers": [],
+    "goalScorers": [
+      {
+        "name": "W. Smith",
+        "period": 1,
+        "time": "07:13",
+        "strength": "ev"
+      },
+      {
+        "name": "K. Sherwood",
+        "period": 2,
+        "time": "02:56",
+        "strength": "ev"
+      },
+      {
+        "name": "T. Toffoli",
+        "period": 3,
+        "time": "00:18",
+        "strength": "pp"
+      },
+      {
+        "name": "M. Celebrini",
+        "period": 5,
+        "time": "00:00",
+        "strength": "ev"
+      }
+    ],
+    "milesBreakdown": {
+      "goalsMiles": 4.0,
+      "ppMiles": 0.25,
+      "hatTrickMiles": 0.0,
+      "totalMiles": 4.25
+    },
+    "totalMiles": 4.25
+  },
+  "latest_completed_game": {
+    "id": 2026020550,
+    "date": "2026-12-16",
+    "startTimeUTC": "2026-12-17T03:00:00Z",
+    "isHome": false,
+    "oppAbbrev": "VGK",
+    "oppName": "Golden Knights",
+    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+    "gameState": "OFF",
+    "gameScheduleState": "OK",
+    "sharksScore": 4,
+    "oppScore": 3,
+    "result": "W",
+    "gameOutcome": "SO",
+    "goals": 4,
+    "oppPPGoals": 2,
+    "oppPPOpps": 3,
+    "oppEmptyPP": 1,
+    "oppPPSummary": "2/3",
+    "hatTricks": 0,
+    "hatTrickPlayers": [],
+    "goalScorers": [
+      {
+        "name": "W. Smith",
+        "period": 1,
+        "time": "07:13",
+        "strength": "ev"
+      },
+      {
+        "name": "K. Sherwood",
+        "period": 2,
+        "time": "02:56",
+        "strength": "ev"
+      },
+      {
+        "name": "T. Toffoli",
+        "period": 3,
+        "time": "00:18",
+        "strength": "pp"
+      },
+      {
+        "name": "M. Celebrini",
+        "period": 5,
+        "time": "00:00",
+        "strength": "ev"
+      }
+    ],
+    "milesBreakdown": {
+      "goalsMiles": 4.0,
+      "ppMiles": 0.25,
+      "hatTrickMiles": 0.0,
+      "totalMiles": 4.25
+    },
+    "totalMiles": 4.25
+  },
+  "next_game": {
+    "id": 2026020575,
+    "date": "2026-12-19",
+    "startTimeUTC": "2026-12-20T03:00:00Z",
+    "isHome": false,
+    "oppAbbrev": "VAN",
+    "oppName": "Canucks",
+    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
     "gameState": "FUT",
     "gameScheduleState": "OK"
   },
   "season_summary": {
-    "total_miles": 149.25,
-    "games_played": 41,
-    "record": "18-19-4",
-    "wins": 18,
+    "total_miles": 153.5,
+    "games_played": 42,
+    "record": "19-19-4",
+    "wins": 19,
     "losses": 19,
     "ot_losses": 4,
-    "total_goals": 123,
-    "total_empty_pp": 97,
+    "total_goals": 127,
+    "total_empty_pp": 98,
     "total_hat_tricks": 1,
-    "avg_miles_per_game": 3.64
+    "avg_miles_per_game": 3.65
   },
   "games": [
     {
@@ -2144,8 +2193,52 @@ window.SHARKS_DATA = {
       "oppName": "Golden Knights",
       "oppLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
       "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-      "gameState": "FUT",
-      "gameScheduleState": "OK"
+      "gameState": "OFF",
+      "gameScheduleState": "OK",
+      "sharksScore": 4,
+      "oppScore": 3,
+      "result": "W",
+      "gameOutcome": "SO",
+      "goals": 4,
+      "oppPPGoals": 2,
+      "oppPPOpps": 3,
+      "oppEmptyPP": 1,
+      "oppPPSummary": "2/3",
+      "hatTricks": 0,
+      "hatTrickPlayers": [],
+      "goalScorers": [
+        {
+          "name": "W. Smith",
+          "period": 1,
+          "time": "07:13",
+          "strength": "ev"
+        },
+        {
+          "name": "K. Sherwood",
+          "period": 2,
+          "time": "02:56",
+          "strength": "ev"
+        },
+        {
+          "name": "T. Toffoli",
+          "period": 3,
+          "time": "00:18",
+          "strength": "pp"
+        },
+        {
+          "name": "M. Celebrini",
+          "period": 5,
+          "time": "00:00",
+          "strength": "ev"
+        }
+      ],
+      "milesBreakdown": {
+        "goalsMiles": 4.0,
+        "ppMiles": 0.25,
+        "hatTrickMiles": 0.0,
+        "totalMiles": 4.25
+      },
+      "totalMiles": 4.25
     },
     {
       "id": 2026020575,
