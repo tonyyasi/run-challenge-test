@@ -1,72 +1,17 @@
 {
-  "date": "2026-12-16",
-  "played": true,
-  "sharks_score": 4,
-  "opp_score": 3,
-  "opp_name": "VGK",
-  "goals": 4,
-  "pp_goals": 1,
-  "opp_empty_pp": 1,
+  "date": "2026-12-17",
+  "played": false,
+  "sharks_score": 0,
+  "opp_score": 0,
+  "opp_name": "",
+  "goals": 0,
+  "pp_goals": 0,
+  "opp_empty_pp": 0,
   "hat_tricks": 0,
-  "total_miles": 4.25,
-  "last_updated": "2026-12-17T11:26:00.201767-08:00",
-  "today_date": "2026-12-17",
-  "yesterday_game": {
-    "id": 2026020550,
-    "date": "2026-12-16",
-    "startTimeUTC": "2026-12-17T03:00:00Z",
-    "isHome": false,
-    "oppAbbrev": "VGK",
-    "oppName": "Golden Knights",
-    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "OFF",
-    "gameScheduleState": "OK",
-    "sharksScore": 4,
-    "oppScore": 3,
-    "result": "W",
-    "gameOutcome": "SO",
-    "goals": 4,
-    "oppPPGoals": 2,
-    "oppPPOpps": 3,
-    "oppEmptyPP": 1,
-    "oppPPSummary": "2/3",
-    "hatTricks": 0,
-    "hatTrickPlayers": [],
-    "goalScorers": [
-      {
-        "name": "W. Smith",
-        "period": 1,
-        "time": "07:13",
-        "strength": "ev"
-      },
-      {
-        "name": "K. Sherwood",
-        "period": 2,
-        "time": "02:56",
-        "strength": "ev"
-      },
-      {
-        "name": "T. Toffoli",
-        "period": 3,
-        "time": "00:18",
-        "strength": "pp"
-      },
-      {
-        "name": "M. Celebrini",
-        "period": 5,
-        "time": "00:00",
-        "strength": "ev"
-      }
-    ],
-    "milesBreakdown": {
-      "goalsMiles": 4.0,
-      "ppMiles": 0.25,
-      "hatTrickMiles": 0.0,
-      "totalMiles": 4.25
-    },
-    "totalMiles": 4.25
-  },
+  "total_miles": 0.0,
+  "last_updated": "2026-12-18T11:20:40.258564-08:00",
+  "today_date": "2026-12-18",
+  "yesterday_game": null,
   "latest_completed_game": {
     "id": 2026020550,
     "date": "2026-12-16",
