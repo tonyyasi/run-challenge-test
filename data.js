@@ -1,5 +1,5 @@
 window.SHARKS_DATA = {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "played": false,
   "sharks_score": 0,
   "opp_score": 0,
@@ -9,8 +9,8 @@ window.SHARKS_DATA = {
   "opp_empty_pp": 0,
   "hat_tricks": 0,
   "total_miles": 0.0,
-  "last_updated": "2026-12-21T14:16:48.156513-08:00",
-  "today_date": "2026-12-21",
+  "last_updated": "2026-12-22T12:35:59.786859-08:00",
+  "today_date": "2026-12-22",
   "yesterday_game": null,
   "latest_completed_game": {
     "id": 2026020575,
