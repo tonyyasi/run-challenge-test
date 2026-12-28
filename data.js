@@ -1,72 +1,17 @@
 window.SHARKS_DATA = {
-  "date": "2026-12-26",
-  "played": true,
-  "sharks_score": 4,
-  "opp_score": 3,
-  "opp_name": "VGK",
-  "goals": 4,
-  "pp_goals": 1,
-  "opp_empty_pp": 1,
+  "date": "2026-12-27",
+  "played": false,
+  "sharks_score": 0,
+  "opp_score": 0,
+  "opp_name": "",
+  "goals": 0,
+  "pp_goals": 0,
+  "opp_empty_pp": 0,
   "hat_tricks": 0,
-  "total_miles": 4.25,
-  "last_updated": "2026-12-27T11:15:23.461185-08:00",
-  "today_date": "2026-12-27",
-  "yesterday_game": {
-    "id": 2026020611,
-    "date": "2026-12-26",
-    "startTimeUTC": "2026-12-27T03:00:00Z",
-    "isHome": true,
-    "oppAbbrev": "VGK",
-    "oppName": "Golden Knights",
-    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "OFF",
-    "gameScheduleState": "OK",
-    "sharksScore": 4,
-    "oppScore": 3,
-    "result": "W",
-    "gameOutcome": "SO",
-    "goals": 4,
-    "oppPPGoals": 0,
-    "oppPPOpps": 1,
-    "oppEmptyPP": 1,
-    "oppPPSummary": "0/1",
-    "hatTricks": 0,
-    "hatTrickPlayers": [],
-    "goalScorers": [
-      {
-        "name": "J. Trouba",
-        "period": 2,
-        "time": "01:42",
-        "strength": "ev"
-      },
-      {
-        "name": "W. Smith",
-        "period": 2,
-        "time": "08:00",
-        "strength": "ev"
-      },
-      {
-        "name": "T. Toffoli",
-        "period": 3,
-        "time": "13:07",
-        "strength": "ev"
-      },
-      {
-        "name": "M. Celebrini",
-        "period": 5,
-        "time": "00:00",
-        "strength": "ev"
-      }
-    ],
-    "milesBreakdown": {
-      "goalsMiles": 4.0,
-      "ppMiles": 0.25,
-      "hatTrickMiles": 0.0,
-      "totalMiles": 4.25
-    },
-    "totalMiles": 4.25
-  },
+  "total_miles": 0.0,
+  "last_updated": "2026-12-28T15:59:03.514125-08:00",
+  "today_date": "2026-12-28",
+  "yesterday_game": null,
   "latest_completed_game": {
     "id": 2026020611,
     "date": "2026-12-26",
@@ -132,7 +77,7 @@ window.SHARKS_DATA = {
     "oppName": "Jets",
     "oppLogo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
     "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "FUT",
+    "gameState": "PRE",
     "gameScheduleState": "OK"
   },
   "season_summary": {
@@ -2411,7 +2356,7 @@ window.SHARKS_DATA = {
       "oppName": "Jets",
       "oppLogo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
       "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-      "gameState": "FUT",
+      "gameState": "PRE",
       "gameScheduleState": "OK"
     },
     {
