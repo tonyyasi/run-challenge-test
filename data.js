@@ -1,141 +1,17 @@
 window.SHARKS_DATA = {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "played": true,
-  "sharks_score": 5,
-  "opp_score": 0,
-  "opp_name": "WPG",
-  "goals": 5,
-  "pp_goals": 6,
-  "opp_empty_pp": 6,
+  "sharks_score": 1,
+  "opp_score": 5,
+  "opp_name": "CGY",
+  "goals": 1,
+  "pp_goals": 4,
+  "opp_empty_pp": 4,
   "hat_tricks": 0,
-  "total_miles": 6.5,
-  "last_updated": "2026-12-29T13:38:15.104275-08:00",
-  "today_date": "2026-12-29",
+  "total_miles": 2.0,
+  "last_updated": "2026-12-30T15:47:50.080469-08:00",
+  "today_date": "2026-12-30",
   "yesterday_game": {
-    "id": 2026020624,
-    "date": "2026-12-28",
-    "startTimeUTC": "2026-12-29T00:00:00Z",
-    "isHome": false,
-    "oppAbbrev": "WPG",
-    "oppName": "Jets",
-    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
-    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "OFF",
-    "gameScheduleState": "OK",
-    "sharksScore": 5,
-    "oppScore": 0,
-    "result": "W",
-    "gameOutcome": "REG",
-    "goals": 5,
-    "oppPPGoals": 0,
-    "oppPPOpps": 6,
-    "oppEmptyPP": 6,
-    "oppPPSummary": "0/6",
-    "hatTricks": 0,
-    "hatTrickPlayers": [],
-    "goalScorers": [
-      {
-        "name": "M. Marchment",
-        "period": 1,
-        "time": "01:56",
-        "strength": "ev"
-      },
-      {
-        "name": "W. Smith",
-        "period": 1,
-        "time": "07:09",
-        "strength": "pp"
-      },
-      {
-        "name": "D. Orlov",
-        "period": 1,
-        "time": "08:33",
-        "strength": "ev"
-      },
-      {
-        "name": "M. Celebrini",
-        "period": 2,
-        "time": "05:31",
-        "strength": "ev"
-      },
-      {
-        "name": "T. Toffoli",
-        "period": 2,
-        "time": "05:56",
-        "strength": "ev"
-      }
-    ],
-    "milesBreakdown": {
-      "goalsMiles": 5.0,
-      "ppMiles": 1.5,
-      "hatTrickMiles": 0.0,
-      "totalMiles": 6.5
-    },
-    "totalMiles": 6.5
-  },
-  "latest_completed_game": {
-    "id": 2026020624,
-    "date": "2026-12-28",
-    "startTimeUTC": "2026-12-29T00:00:00Z",
-    "isHome": false,
-    "oppAbbrev": "WPG",
-    "oppName": "Jets",
-    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
-    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "OFF",
-    "gameScheduleState": "OK",
-    "sharksScore": 5,
-    "oppScore": 0,
-    "result": "W",
-    "gameOutcome": "REG",
-    "goals": 5,
-    "oppPPGoals": 0,
-    "oppPPOpps": 6,
-    "oppEmptyPP": 6,
-    "oppPPSummary": "0/6",
-    "hatTricks": 0,
-    "hatTrickPlayers": [],
-    "goalScorers": [
-      {
-        "name": "M. Marchment",
-        "period": 1,
-        "time": "01:56",
-        "strength": "ev"
-      },
-      {
-        "name": "W. Smith",
-        "period": 1,
-        "time": "07:09",
-        "strength": "pp"
-      },
-      {
-        "name": "D. Orlov",
-        "period": 1,
-        "time": "08:33",
-        "strength": "ev"
-      },
-      {
-        "name": "M. Celebrini",
-        "period": 2,
-        "time": "05:31",
-        "strength": "ev"
-      },
-      {
-        "name": "T. Toffoli",
-        "period": 2,
-        "time": "05:56",
-        "strength": "ev"
-      }
-    ],
-    "milesBreakdown": {
-      "goalsMiles": 5.0,
-      "ppMiles": 1.5,
-      "hatTrickMiles": 0.0,
-      "totalMiles": 6.5
-    },
-    "totalMiles": 6.5
-  },
-  "next_game": {
     "id": 2026020632,
     "date": "2026-12-29",
     "startTimeUTC": "2026-12-30T01:00:00Z",
@@ -144,20 +20,96 @@ window.SHARKS_DATA = {
     "oppName": "Flames",
     "oppLogo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
     "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+    "gameState": "OFF",
+    "gameScheduleState": "OK",
+    "sharksScore": 1,
+    "oppScore": 5,
+    "result": "L",
+    "gameOutcome": "REG",
+    "goals": 1,
+    "oppPPGoals": 1,
+    "oppPPOpps": 5,
+    "oppEmptyPP": 4,
+    "oppPPSummary": "1/5",
+    "hatTricks": 0,
+    "hatTrickPlayers": [],
+    "goalScorers": [
+      {
+        "name": "W. Smith",
+        "period": 2,
+        "time": "10:16",
+        "strength": "ev"
+      }
+    ],
+    "milesBreakdown": {
+      "goalsMiles": 1.0,
+      "ppMiles": 1.0,
+      "hatTrickMiles": 0.0,
+      "totalMiles": 2.0
+    },
+    "totalMiles": 2.0
+  },
+  "latest_completed_game": {
+    "id": 2026020632,
+    "date": "2026-12-29",
+    "startTimeUTC": "2026-12-30T01:00:00Z",
+    "isHome": false,
+    "oppAbbrev": "CGY",
+    "oppName": "Flames",
+    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
+    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+    "gameState": "OFF",
+    "gameScheduleState": "OK",
+    "sharksScore": 1,
+    "oppScore": 5,
+    "result": "L",
+    "gameOutcome": "REG",
+    "goals": 1,
+    "oppPPGoals": 1,
+    "oppPPOpps": 5,
+    "oppEmptyPP": 4,
+    "oppPPSummary": "1/5",
+    "hatTricks": 0,
+    "hatTrickPlayers": [],
+    "goalScorers": [
+      {
+        "name": "W. Smith",
+        "period": 2,
+        "time": "10:16",
+        "strength": "ev"
+      }
+    ],
+    "milesBreakdown": {
+      "goalsMiles": 1.0,
+      "ppMiles": 1.0,
+      "hatTrickMiles": 0.0,
+      "totalMiles": 2.0
+    },
+    "totalMiles": 2.0
+  },
+  "next_game": {
+    "id": 2026020653,
+    "date": "2027-01-01",
+    "startTimeUTC": "2027-01-01T21:00:00Z",
+    "isHome": true,
+    "oppAbbrev": "PHI",
+    "oppName": "Flyers",
+    "oppLogo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+    "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
     "gameState": "FUT",
     "gameScheduleState": "OK"
   },
   "season_summary": {
-    "total_miles": 172.0,
-    "games_played": 46,
-    "record": "23-19-4",
+    "total_miles": 174.0,
+    "games_played": 47,
+    "record": "23-20-4",
     "wins": 23,
-    "losses": 19,
+    "losses": 20,
     "ot_losses": 4,
-    "total_goals": 143,
-    "total_empty_pp": 108,
+    "total_goals": 144,
+    "total_empty_pp": 112,
     "total_hat_tricks": 1,
-    "avg_miles_per_game": 3.74
+    "avg_miles_per_game": 3.7
   },
   "games": [
     {
@@ -2485,8 +2437,34 @@ window.SHARKS_DATA = {
       "oppName": "Flames",
       "oppLogo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
       "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-      "gameState": "FUT",
-      "gameScheduleState": "OK"
+      "gameState": "OFF",
+      "gameScheduleState": "OK",
+      "sharksScore": 1,
+      "oppScore": 5,
+      "result": "L",
+      "gameOutcome": "REG",
+      "goals": 1,
+      "oppPPGoals": 1,
+      "oppPPOpps": 5,
+      "oppEmptyPP": 4,
+      "oppPPSummary": "1/5",
+      "hatTricks": 0,
+      "hatTrickPlayers": [],
+      "goalScorers": [
+        {
+          "name": "W. Smith",
+          "period": 2,
+          "time": "10:16",
+          "strength": "ev"
+        }
+      ],
+      "milesBreakdown": {
+        "goalsMiles": 1.0,
+        "ppMiles": 1.0,
+        "hatTrickMiles": 0.0,
+        "totalMiles": 2.0
+      },
+      "totalMiles": 2.0
     },
     {
       "id": 2026020653,
