@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "played": false,
   "sharks_score": 0,
   "opp_score": 0,
@@ -9,8 +9,8 @@
   "opp_empty_pp": 0,
   "hat_tricks": 0,
   "total_miles": 0.0,
-  "last_updated": "2026-12-31T13:06:34.032847-08:00",
-  "today_date": "2026-12-31",
+  "last_updated": "2027-01-01T13:29:51.234904-08:00",
+  "today_date": "2027-01-01",
   "yesterday_game": null,
   "latest_completed_game": {
     "id": 2026020632,
@@ -59,7 +59,7 @@
     "oppName": "Flyers",
     "oppLogo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
     "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "gameState": "FUT",
+    "gameState": "LIVE",
     "gameScheduleState": "OK"
   },
   "season_summary": {
@@ -2438,7 +2438,7 @@
       "oppName": "Flyers",
       "oppLogo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
       "sharksLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-      "gameState": "FUT",
+      "gameState": "LIVE",
       "gameScheduleState": "OK"
     },
     {
